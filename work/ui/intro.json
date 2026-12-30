@@ -1,0 +1,11 @@
+{
+  "asset":"TEST.SFD",
+  "timing":"Inclusive display frames from zero at 30000/1001 fps",
+  "canvas":[320,240],
+  "overlays":[
+    {"frames":[1182,1412],"en":["Configuring equipment","Stand by"],"areas":[[0,6,178,52],[134,182,186,52]]},
+    {"frames":[1182,1412],"en":"READY IN {8 through 1} s","area":[244,5,76,47]},
+    {"frames":[1413,1420],"en":"Equipment ready.","area":[174,94,146,76]},
+    {"frames":[1421,3066],"en":"PLAY","area":[274,199,38,9],"override":"PAUSE","pause_frames":[[1477,1526],[1701,1750],[1830,1882],[2048,2110],[2248,2298],[2388,2452]]}
+  ]
+}

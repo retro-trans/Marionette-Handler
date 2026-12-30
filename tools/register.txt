@@ -1,0 +1,161 @@
+advance 760
+press START 5
+advance 120
+press START 5
+advance 60
+press A 5
+advance 260
+press A 5
+advance 100
+press A 5
+advance 360
+press A 5
+advance 1180
+stick -100 -100 15
+advance 5
+stick -127 -127 80
+press LEFT 50
+advance 12
+stick -30000 -30000 20
+advance 5
+stick 0 -30000 18
+advance 5
+press A 5
+advance 10
+stick 30000 0 20
+advance 8
+press A 5
+advance 90
+stick 32000 0 9
+advance 3
+press A 5
+advance 100
+stick -32000 0 17
+advance 5
+press A 6
+advance 6
+stick 32000 0 17
+advance 6
+press A 6
+advance 130
+stick -32000 0 17
+advance 4
+press A 5
+advance 5
+press A 5
+advance 5
+stick 32000 0 17
+advance 6
+press A 5
+advance 100
+press B 5
+advance 6
+press B 5
+advance 6
+stick -30000 8000 20
+advance 4
+press A 5
+advance 5
+press A 5
+advance 5
+press A 5
+advance 5
+press A 5
+advance 6
+stick 30000 0 21
+advance 6
+press A 5
+advance 140
+stick 32000 -32000 9
+advance 6
+press A 5
+advance 100
+stick -30000 9500 22
+advance 6
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+stick 31000 0 23
+advance 6
+press A 5
+advance 100
+stick 0 -32000 15
+advance 6
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+stick -30000 21000 22
+advance 5
+stick 0 -32000 8
+advance 6
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+stick 32000 0 24
+advance 6
+press A 5
+advance 100
+stick 1000 -31000 22
+advance 5
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+stick -31000 19000 21
+advance 6
+stick 31000 -19000 21
+advance 12
+press A 10
+advance 20
+press A 10
+advance 20
+advance 160
+stick 32000 12000 36
+advance 10
+press A 6
+advance 160
+stick -32000 -4000 23
+advance 10
+press A 6
+advance 14
+press A 6
+advance 14
+press A 6
+advance 14
+press A 6
+advance 14
+stick 32000 -4000 23
+advance 10
+press A 6
+advance 130
+stick -31000 5000 23
+advance 10
+press A 6
+advance 14
+press A 6
+advance 14
+stick 31000 -5000 23
+advance 10
+press A 6
+advance 150
+advance 440
+advance 240

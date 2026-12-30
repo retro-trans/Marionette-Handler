@@ -1,0 +1,16 @@
+advance 760
+press START 5
+advance 120
+press START 5
+advance 60
+press A 5
+advance 260
+shot
+press A 5
+advance 100
+press A 5
+advance 360
+shot
+press A 5
+advance 1180
+shot

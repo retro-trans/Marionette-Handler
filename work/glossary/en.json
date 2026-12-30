@@ -1,0 +1,27 @@
+{
+  "game": "Marionette Handler",
+  "revision": "T2201M V1.002",
+  "policy": "Use the entered name without a suffix. Keep MARCS, WMA and MARK uppercase in game. Use Unit where a narrow menu refers to an individual Marionette. No gender inferred for the player or rivals.",
+  "terms": [
+    ["マリオネット","Marionette","Player-programmed machine, 67848"],
+    ["機体","Unit","File manager and equipment, 7ba28"],
+    ["ＭＡＲＣＳ","MARCS","In-game system, 68664"],
+    ["ナビゲータ","navigator","MARCS guide, 71784. Polite, warm and increasingly worried during long sessions. No verified personal name, nickname or gender."],
+    ["模型のタムラ","Tamura Models","Shop and daily Tamura Cup, 59948"],
+    ["宮田","Miyata","Shop hosting three rulesets, 599a0"],
+    ["ベーシックセット","Basic Set","First purchase, 739c8"],
+    ["メインウェポン","main weapon","Attack chip, 540bc"],
+    ["サブウェポン","sub weapon","Attack chip, 5413c"],
+    ["スペシャルウェポン","special weapon","Attack chip, 54158"],
+    ["索敵","scan","Radar, 5419c"],
+    ["分岐","branch","Programming, 54340"],
+    ["ＭＡＲＫ","mark","Medium-range radar lock, 5419c"],
+    ["オーバーホール","overhaul","Shop service, 6d2fc"],
+    ["トライアル","Trial","Rank progression, 68460"],
+    ["問題","Test","Trial objective, 56008"],
+    ["メモリーカード","memory card","Save device, 80248"],
+    ["メモリー","memory","Installed part, 6927c"],
+    ["リペアキット","repair kit","Maintenance, 6bacc"],
+    ["クリーニングキット","cleaning kit","Maintenance, 6bcd0"]
+  ]
+}

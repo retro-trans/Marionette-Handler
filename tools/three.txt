@@ -1,0 +1,445 @@
+advance 280
+shot
+advance 480
+press START 5
+advance 120
+shot
+press START 5
+advance 60
+shot
+save 0
+press A 5
+advance 260
+shot
+press A 5
+advance 100
+shot
+press A 5
+advance 360
+shot
+press A 5
+advance 1180
+shot
+stick -100 -100 15
+advance 5
+stick -127 -127 80
+press LEFT 50
+advance 12
+stick -30000 -30000 20
+advance 5
+stick 0 -30000 18
+advance 5
+press A 5
+advance 10
+stick 30000 0 20
+advance 8
+press A 5
+advance 90
+shot
+stick 32000 0 9
+advance 3
+press A 5
+advance 100
+stick -32000 0 17
+advance 5
+press A 6
+advance 6
+stick 32000 0 17
+advance 6
+press A 6
+advance 130
+shot
+stick -32000 0 17
+advance 4
+press A 5
+advance 5
+press A 5
+advance 5
+stick 32000 0 17
+advance 6
+press A 5
+advance 100
+shot
+press B 5
+advance 6
+press B 5
+advance 6
+stick -30000 8000 20
+advance 4
+press A 5
+advance 5
+press A 5
+advance 5
+press A 5
+advance 5
+press A 5
+advance 6
+stick 30000 0 21
+advance 6
+press A 5
+advance 140
+shot
+stick 32000 -32000 9
+advance 6
+press A 5
+advance 100
+shot
+stick -30000 9500 22
+advance 6
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+shot
+stick 31000 0 23
+advance 6
+press A 5
+advance 100
+stick 0 -32000 15
+advance 6
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+shot
+advance 7
+stick -30000 21000 22
+advance 5
+stick 0 -32000 8
+advance 6
+press A 5
+advance 7
+press A 5
+shot
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+stick 32000 0 24
+advance 6
+press A 5
+advance 100
+stick 1000 -31000 22
+advance 5
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+press A 5
+advance 7
+stick -31000 19000 21
+advance 6
+stick 31000 -19000 21
+advance 12
+press A 10
+advance 20
+press A 10
+advance 20
+advance 160
+stick 32000 12000 36
+advance 10
+press A 6
+advance 160
+stick -32000 -4000 23
+advance 10
+press A 6
+advance 14
+press A 6
+advance 14
+press A 6
+advance 14
+press A 6
+advance 14
+stick 32000 -4000 23
+advance 10
+press A 6
+advance 130
+stick -31000 5000 23
+advance 10
+press A 6
+advance 14
+press A 6
+advance 14
+stick 31000 -5000 23
+advance 10
+press A 6
+advance 150
+advance 440
+advance 240
+advance 750
+stick 7000 -32000 26
+advance 40
+shot
+shot
+press A 8
+advance 420
+shot
+stick 5000 15000 26
+advance 6
+press A 8
+advance 90
+shot
+shot
+stick 12000 24000 14
+advance 8
+press A 6
+advance 100
+shot
+stick -32000 21600 69
+advance 10
+press A 7
+advance 100
+shot
+stick 1000 28000 5
+advance 8
+press A 7
+advance 120
+shot
+press A 7
+advance 240
+shot
+press B 6
+advance 290
+shot
+stick 10000 -32000 60
+advance 8
+press A 6
+advance 240
+shot
+stick -30000 1000 8
+advance 8
+press A 7
+advance 230
+shot
+save 3
+stick -23000 15000 20
+advance 10
+press A 6
+advance 120
+shot
+stick 22000 16000 16
+advance 20
+press A 6
+advance 180
+shot
+press A 5
+advance 150
+shot
+press A 6
+advance 60
+press B 6
+advance 45
+stick 30000 -6000 41
+advance 12
+press A 5
+advance 120
+shot
+stick 28000 1000 17
+advance 8
+press A 7
+advance 160
+shot
+stick 24000 1000 8
+advance 8
+press A 7
+advance 200
+shot
+press A 6
+advance 420
+shot
+advance 940
+shot
+press START 5
+advance 360
+shot
+advance 730
+shot
+press B 6
+advance 690
+shot
+advance 580
+shot
+stick 32000 -9000 16
+advance 10
+press A 6
+advance 200
+shot
+stick -30000 1000 16
+advance 12
+press A 6
+advance 330
+shot
+stick -31000 22500 60
+advance 30
+press A 5
+advance 180
+shot
+stick 2000 -25000 14
+advance 16
+press A 6
+advance 160
+shot
+stick -3000 30000 11
+advance 15
+press A 7
+advance 160
+shot
+save 6
+stick -3000 30000 5
+advance 12
+press A 7
+advance 120
+shot
+save 7
+advance 12
+press A 5
+advance 1640
+shot
+advance 900
+shot
+advance 600
+shot
+advance 12
+stick -12000 32000 20
+advance 16
+shot
+press A 5
+advance 150
+shot
+press A 5
+advance 4150
+shot
+advance 1450
+shot
+save 8
+advance 20
+stick -12000 32000 28
+advance 16
+shot
+press A 5
+advance 160
+shot
+shot
+press A 5
+advance 3000
+shot
+advance 500
+shot
+advance 350
+shot
+advance 270
+shot
+advance 270
+shot
+advance 270
+shot
+advance 270
+shot
+advance 270
+shot
+advance 270
+shot
+advance 270
+shot
+advance 550
+shot
+advance 1100
+shot
+advance 1200
+shot
+advance 1200
+shot
+shot
+load 8
+advance 18
+stick -11000 -32000 31
+advance 15
+shot
+press A 5
+advance 400
+shot
+advance 18
+stick -18000 26000 10
+advance 10
+shot
+stick 0 32000 3
+advance 10
+shot
+press A 5
+advance 110
+shot
+press A 5
+advance 110
+shot
+save 1
+load 1
+advance 20
+stick -1000 32000 25
+advance 18
+shot
+advance 18
+press A 5
+advance 140
+stick 32000 1000 9
+advance 16
+shot
+press A 5
+advance 150
+press A 5
+advance 150
+shot
+stick 32000 1000 24
+advance 18
+shot
+save 4
+press A 5
+advance 130
+shot
+stick 32000 -4000 70
+advance 14
+shot
+press A 5
+advance 402
+stick -32000 1000 66
+advance 14
+stick 1000 32000 57
+advance 16
+stick 1000 -32000 5
+advance 12
+shot
+press A 5
+advance 180
+shot
+save 5
+press A 5
+advance 1380
+shot
+advance 350
+shot
+advance 350
+shot
+advance 350
+shot
+advance 350
+shot
+advance 350
+shot
+advance 350
+shot
+advance 650
+shot
+advance 1000
+shot
+advance 1000
+shot
+save 9
