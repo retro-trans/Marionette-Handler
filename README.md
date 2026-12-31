@@ -8,21 +8,22 @@ Help proofread the navigator’s dialogue, check short labels in the programming
 
 ## Play it
 
-**No patch has been published yet.** Local build 0.1.3 translates menus, programming help, MARCS dialogue, shop and trial text, and the opening movie captions. The Japanese name keyboards remain available. Select **ABC** to enter Latin letters.
+[Download v0.8.0](https://github.com/retro-trans/Marionette-Handler/releases/tag/v0.8.0)
+
+The English patch covers menus, programming help, MARCS dialogue, shopping, trials and opening movie captions. The Japanese name keyboards remain available. Select **ABC** to enter Latin letters.
 
 ### Apply
 
-| Source | Local patch filename |
-| --- | --- |
-| Japan, T2201M V1.002, 16 tracks | `Marionette-Handler-English-0.1.3.dcp` |
+1. In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases), refresh the catalog and open **Automatic**. Select your original Japanese CUE with all 16 BIN files beside it. Check that Marionette Handler English 0.8.0 appears.
+2. Choose **GDI** and a new output folder. Select **Patch**, then open the resulting GDI in Flycast with its tracks beside it.
 
-The verified 0.1.3 patch has SHA-256 `639025898375f0a576375f2d300a869c912d21b620aaf48aecd4387cae90228f`. The filename and hash identify the test artifact. This repository contains no patch download.
+For manual patching, download the DCP below. In the **DCP** tab, select the same original CUE and the downloaded patch, choose GDI and a new output folder, then select **Patch**.
 
-1. Check your own 16 BIN tracks against the [source checksums](docs/source.sha256). The build tools expect the filenames listed there and the matching CUE.
-2. To reproduce the patch test, follow [Translate it](#translate-it) and the [packaging steps](docs/editing.md#package-and-test). The Retro Trans DCP engine applies the patch to a clean GDI with the track offsets normalized and writes a new GDI.
-3. Open the resulting GDI with its tracks beside it in Flycast. If you built directly from this repository, you can also play `work/output/MH.gdi` without applying a patch.
+| Platform | Edition or DLC | Required input | Patch |
+| --- | --- | --- | --- |
+| Dreamcast | Japan, T2201M V1.002 | Original CUE + 16 BIN tracks | [Marionette-Handler-English-0.8.0.dcp](https://github.com/retro-trans/Marionette-Handler/releases/download/v0.8.0/Marionette-Handler-English-0.8.0.dcp) |
 
-Back up your VMU before testing. A VMU from 0.1.1 loaded in 0.1.3. The three trial records also survived a restart on 0.1.3. Compatibility with all Japanese saves is unverified.
+Check the tracks against [SOURCE-SHA256.txt](https://github.com/retro-trans/Marionette-Handler/releases/download/v0.8.0/SOURCE-SHA256.txt) and the downloads against [SHA256SUMS.txt](https://github.com/retro-trans/Marionette-Handler/releases/download/v0.8.0/SHA256SUMS.txt). Back up your VMU first. The 0.1.3 test build loaded a 0.1.1 save and retained three trial records after a restart. Compatibility with Japanese saves remains unverified.
 
 ## Check the translation
 
@@ -77,6 +78,6 @@ Keep this fan translation free. Players supply their own copy of the game. Do no
 
 ## Status
 
-Build 0.1.3 verifies 465 text records and edits 222 graphic regions across 17 textures. The counts include repeated labels and display data. Human proofreading coverage has not been measured.
+Version 0.8.0 carries forward the tested 0.1.3 game content. The build verifies 465 text records and edits 222 graphic regions across 17 textures. The counts include repeated labels and display data. Human proofreading coverage has not been measured.
 
 Playtesting covered registration, shopping, programming, simulation, the first three Class D trials and a VMU reload. Later ranks, multiplayer tournament brackets and real hardware still need testing. See the [coverage report](docs/coverage.md) and [changelog](CHANGELOG.md).

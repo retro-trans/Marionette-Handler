@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0
+
+- First public English patch for the Japanese Dreamcast release, T2201M V1.002. Game content matches local build 0.1.3.
+- Added Retro Trans Automatic support for original CUE/BIN input and GDI output. The release uses the player's own boot sector and includes 19 file deltas.
+
 ## 0.1.3
 
 - Cleared two residual rows under the shared Details button. Verified Unit, Weapons, Parts and Service in Flycast.

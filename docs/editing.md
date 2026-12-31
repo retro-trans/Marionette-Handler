@@ -34,6 +34,8 @@ The source and inserted strings in work/source/ui.json are for local review. Com
 
 ## Package and test
 
+Keep the raw package local. It includes the disc boot header. For v0.8.0 we copied only the 19 xdelta entries from the verified 0.1.3 package to a new ZIP, added the patch metadata from DCP-AUTOMATIC.json as its UTF-8 ZIP comment and used the .dcp extension. Verify the result against the original CUE and all 16 BIN tracks in Retro Trans Automatic before distributing it.
+
 Packaging uses the local Retro Trans tools checkout at E:/Projects/retro-trans-tools with the bundled Windows DCP engine. Adjust the import path in tools/package.py if necessary. Allow several GB for staging on one volume. Do not modify the hard-linked staging tracks.
 
 ~~~powershell
